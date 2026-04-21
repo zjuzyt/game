@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>休闲钓鱼</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header>
+        <h1>休闲钓鱼</h1>
+        <p>点击水面抛竿，鱼咬钩后按住“收线”或空格把鱼拉上来。</p>
+      </header>
+
+      <section class="hud">
+        <div>总分 <strong id="score">0</strong></div>
+        <div>已钓 <strong id="caught">0</strong></div>
+        <div>状态 <strong id="status">待抛竿</strong></div>
+      </section>
+
+      <canvas id="lake" width="980" height="460" aria-label="钓鱼画布"></canvas>
+
+      <section class="bars">
+        <label>拉线进度</label>
+        <div class="bar"><span id="progressBar"></span></div>
+        <label>线组张力</label>
+        <div class="bar danger"><span id="tensionBar"></span></div>
+      </section>
+
+      <section class="controls">
+        <button id="reelBtn">收线（按住）</button>
+        <button id="resetBtn">重置本局</button>
+        <a class="home" href="../index.html">返回</a>
+      </section>
+
+      <section class="book">
+        <h2>鱼获记录</h2>
+        <ul id="log"></ul>
+      </section>
+    </main>
+
+    <script src="./game.js"></script>
+  </body>
+</html>
